@@ -120,7 +120,7 @@ export default function VacProtocolWorld() {
             12
           </div>
           <div className="mono mt-2 text-[10px] leading-relaxed text-slate-400">
-            accepted entries, zero pending; 11 of 12 replayed green on 2026-10-19. Regenerated mechanically from committed HEAD trees, reviewed like code
+            registered claims. 11 accepted, 1 invalidated (model-drift/vac), none pending. 11 accepted claims replay green weekly. Regenerated mechanically from committed HEAD trees, reviewed like code
           </div>
           <div className="mono mt-2.5 text-[10px] leading-relaxed text-slate-500">
             23 tampered fixtures in CI, every one refused: a gate must prove it can block
