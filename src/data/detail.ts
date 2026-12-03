@@ -53,7 +53,7 @@ export const PROJECT_DETAIL: Record<string, ProjectDetail> = {
     [["Machine family: coordinated seeds", "done"], ["Cloud certification in Actions", "done"], ["Gate on own contract (vac-gate)", "done"]]
   ),
   "vac-protocol": D(
-    [["registry", "12 accepted · 11 of 12 replayed green 2026-10-19"], ["tamper fixtures", "23, all refused"], ["evidence profiles", "5"]],
+    [["registry", "11 accepted, 1 invalidated, none pending"], ["tamper fixtures", "23, all refused"], ["evidence profiles", "5"]],
     [["Fifth profile: the drift board", "done"], ["Weekly replay workflow", "done"], ["External replay requests", "todo"]]
   ),
   "vac-gate": D(
